@@ -18,7 +18,7 @@ API_ID = _env_int("API_ID", 34012357)
 API_HASH = os.environ.get("API_HASH", "a3d761eab4a0a94676d7258cff4dd576").strip()
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9091408552:AAGqpsgqkj-antfIuVyB-tMi_917arcaNBk").strip()
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Ramzy:Ramzy@cluster0.od4yk.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0").strip()
-DATABASE_NAME = os.environ.get("DATABASE_NAME", "zipextractor").strip() or "zipextractor"
+DATABASE_NAME = os.environ.get("DATABASE_NAME", "zipextractor").strip()
 
 # Comma-separated admin IDs
 ADMIN_IDS = []
